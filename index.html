@@ -1,0 +1,232 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Srisowndharya | Portfolio</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #071525;
+  color: #ffffff;
+  line-height: 1.7;
+}
+
+header {
+  background: #0d2238;
+  padding: 20px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.logo {
+  color: #35d6c5;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 10px;
+}
+
+nav a:hover {
+  color: #35d6c5;
+}
+
+section {
+  padding: 65px 10%;
+}
+
+.hero {
+  min-height: 380px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.hero h1 {
+  font-size: 42px;
+  color: #35d6c5;
+}
+
+.hero h2 {
+  margin: 10px 0;
+}
+
+.hero p {
+  max-width: 650px;
+  color: #c6d4df;
+}
+
+.heading {
+  color: #35d6c5;
+  margin-bottom: 22px;
+  font-size: 28px;
+}
+
+.card {
+  background: #102a43;
+  padding: 22px;
+  border-radius: 12px;
+  margin: 15px 0;
+  border: 1px solid #24445e;
+}
+
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.skills span {
+  background: #164c56;
+  color: #ffffff;
+  padding: 10px 18px;
+  border-radius: 20px;
+}
+
+.project-grid, .certificate-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 18px;
+}
+
+.project-grid .card, .certificate-grid .card {
+  margin: 0;
+}
+
+.certificate-grid img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.contact a {
+  color: #35d6c5;
+}
+
+footer {
+  text-align: center;
+  background: #0d2238;
+  padding: 22px;
+  color: #c6d4df;
+}
+
+@media(max-width:600px) {
+  header {
+    flex-direction: column;
+    gap: 12px;
+  }
+  nav a {
+    margin: 5px;
+    font-size: 13px;
+  }
+  .hero h1 {
+    font-size: 32px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">My Portfolio</div>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#education">Education</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#certificates">Certificates</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h1>Hi, I'm Srisowndharya .S</h1>
+  <h2>Engineering Student | Aspiring Developer</h2>
+  <p>Welcome to my personal portfolio. I am passionate about learning new technologies, developing creative ideas and building innovative projects.</p>
+</section>
+
+<section id="about">
+  <h2 class="heading">About Me</h2>
+  <div class="card">
+    <p>I am an engineering student interested in programming, technology and innovation. I enjoy learning new skills, participating in technical events and working on creative projects.</p>
+  </div>
+</section>
+
+<section id="education">
+  <h2 class="heading">Education</h2>
+  <div class="card">
+    <h3>Undergraduate Engineering</h3>
+    <p>College: [Your College Name]</p>
+    <p>Department: [Your Department]</p>
+  </div>
+</section>
+
+<section id="skills">
+  <h2 class="heading">My Skills</h2>
+  <div class="skills">
+    <span>C Programming</span>
+    <span>HTML</span>
+    <span>CSS</span>
+    <span>Problem Solving</span>
+    <span>Teamwork</span>
+    <span>Communication</span>
+  </div>
+</section>
+
+<section id="projects">
+  <h2 class="heading">My Projects</h2>
+  <div class="project-grid">
+    <div class="card">
+      <h3>Automatic Rain Protecting Clothline</h3>
+      <p>A project developed during the Fusion 24-Hour Hackathon.</p>
+    </div>
+    <div class="card">
+      <h3>Other Projects</h3>
+      <p>More innovative projects will be added here.</p>
+    </div>
+  </div>
+</section>
+
+<section id="certificates">
+  <h2 class="heading">My Certificates</h2>
+  <div class="certificate-grid">
+    <div class="card">
+      <h3>Certificate 1</h3>
+      <p>Replace this section with your certificate image.</p>
+    </div>
+    <div class="card">
+      <h3>Certificate 2</h3>
+      <p>Replace this section with your certificate image.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <h2 class="heading">Contact Me</h2>
+  <div class="card">
+    <p>LinkedIn: <a href="https://www.linkedin.com/">My LinkedIn Profile</a></p>
+    <p>GitHub: <a href="https://github.com/">My GitHub Profile</a></p>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Srisowndharya .S | Personal Portfolio</p>
+</footer>
+
+</body>
+</html>
